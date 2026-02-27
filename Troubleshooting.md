@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This guide covers common issues and solutions for the NetBox vCenter Server plugin.
 
 ## Connection Issues

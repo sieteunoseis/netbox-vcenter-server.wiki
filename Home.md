@@ -1,5 +1,3 @@
-# NetBox vCenter Server Plugin
-
 Welcome to the NetBox vCenter Server Plugin documentation!
 
 This plugin provides a dashboard for viewing and importing VMs from VMware vCenter servers directly into [NetBox](https://netbox.dev/). It supports multiple vCenter servers with per-server caching and bulk VM import capabilities.

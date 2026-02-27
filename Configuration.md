@@ -1,5 +1,3 @@
-# Configuration
-
 This page documents all configuration options for the NetBox vCenter Server plugin.
 
 ## Full Configuration Example

@@ -1,5 +1,3 @@
-# Usage
-
 This guide covers how to use the NetBox vCenter Server plugin to sync and import VMs.
 
 ## Import Dashboard

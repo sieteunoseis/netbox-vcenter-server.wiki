@@ -1,5 +1,3 @@
-# Installation
-
 This guide covers installing the NetBox vCenter Server plugin.
 
 ## Requirements
